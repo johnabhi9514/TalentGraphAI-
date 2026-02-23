@@ -1,0 +1,14 @@
+[project]
+name = "multi-agent-rag-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "better>=2018.4.24",
+    "chunking>=0.0.2",
+    "pinecone>=8.1.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.2.1",
+    "uuid>=1.30",
+]
